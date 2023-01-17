@@ -14,11 +14,11 @@ We will work on our posts feature. Dylan will lead front end development of the 
 
 ### Wednesday
 
-We will continue work on the posts feature, wrapping it up, and begin and finish work on the friends, comments, and reactions features.  
+We will continue work on the posts feature, wrapping it up, and begin and finish work on the friends, comments, and reactions features. Dylan and Noam will divide the react components and Tom, Chad, and Will shall divide the backend.  
 
 ### Thursday
 
-We will create a customizable profile page. 
+We will create a customizable profile page, with the profile overview react component to be made by Dylan, and the backend done by Will. Tom, Noam, and Chad will fine-tune and bug fix existing components. 
 
 ### Friday
 
