@@ -1,7 +1,8 @@
 Quokka is a social media application that lets users create memories and foster relationships. It allows users to create and share posts with rich text, location data, and images. 
 
-[Live Link](https://quokka-yq9w.onrender.com/)
-[ORIGINAL WIREFRAMES](https://www.figma.com/file/ybB5SxBFIVSSNR7wg5lafF/Wireframes?node-id=0%3A1&t=OjEqmlRYclixKcIY-1)
+* [Live Link](https://quokka-yq9w.onrender.com/)
+* [Original Figma Wireframes](https://www.figma.com/file/ybB5SxBFIVSSNR7wg5lafF/Wireframes?node-id=0%3A1&t=OjEqmlRYclixKcIY-1)
+* [Postman API Endpoints](https://www.postman.com/getquokka)
 
 ## WYSIWYG Rich Text Editor
 
