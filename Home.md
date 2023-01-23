@@ -21,5 +21,7 @@ Styling intended for a parent class, such as in our PostIndexItem component, cou
 
 <img width="1011" alt="image" src="https://user-images.githubusercontent.com/14003649/213982340-b89cdda0-f2f9-4bdd-8f9e-4bed7623e732.png">
 
+A pin on a map is a bold declaration that 'I was here!' Memories and locations are tied inextricably together, so we decided that every post would require a location be selected on a map to be created. Geographic data, represented as a positional array of longitude and latitude, was created at the same time as the post by a user selecting a map. We then display a single pin on a map for a single post, and an array of pins on a user's profile, creating a visual representation of everywhere they've created strong and lasting memories. 
+
 
 
