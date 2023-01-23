@@ -24,5 +24,6 @@ Styling intended for a parent class, such as in our PostIndexItem component, cou
 
 A pin on a map is a bold declaration that 'I was here!' Memories and locations are tied inextricably together, so we decided that every post would require a location be selected on a map to be created. Geographic data, represented as a positional array of longitude and latitude, was created at the same time as the post by a user selecting a map. We then display a single pin on a map for a single post, and an array of pins on a user's profile, creating a visual representation of everywhere they've created strong and lasting memories. 
 
+In order to display the pins, we utilized the React version of Google Maps API (react-google-maps). This API requires a user's latitude and longitude to display the pin in the correct location. Understanding that the user would likely know their positional location on a map rather than their exact latitude and longitude, we implemented a clickable map feature. When a user selects their location on the map, that location's latitude and longitude become stored in the database and the pin can thus be correctly displayed on all their posts. 
 
-
+On the home page, all pins are displayed together on an enlarged map that serves to visually portray the wide variety of locations from where posts have been written. These pins each serve as a link to the original post from that location to allow easy access between the large map and each individual post.
