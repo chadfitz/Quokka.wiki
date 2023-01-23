@@ -9,14 +9,17 @@ Quokka is a social media application that lets users create memories and foster 
 
 Allowing users to fully express themselves through their writing requires formatted text, so we implemented Quill -- a WYSIWYG rich text editor. Under the hood, it uses html to allow users to bold and italicize text, create list items, and create headers.  We had to parse the HTML data securely and consider how to handle the broader implications of user-styled content when writing our own CSS. 
 
-`
-parent descendant {
+```
+.parent-class descendant {
   property: value;
 }
-`
+```
+
+Styling intended for a parent class, such as in our PostIndexItem component, could trickle down to user-formatted content, potentially causing discrepancies in how the content was presented. Furthermore, user applied formatting appearing at all in certain places could be problematic, allowing some users to make the content they had written appear unduly large by using header tags. By requiring a short plaintext description of each post to be used for the preview, we were able to improve user experience by making content appear in a more consistent way. 
 
 ## Location Data
 
 <img width="1011" alt="image" src="https://user-images.githubusercontent.com/14003649/213982340-b89cdda0-f2f9-4bdd-8f9e-4bed7623e732.png">
+
 
 
